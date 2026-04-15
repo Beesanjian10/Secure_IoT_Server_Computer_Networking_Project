@@ -1,0 +1,53 @@
+Apr 14 21:14:18.075 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 14 21:14:18.075 HYPERVISOR: Started on IP = localhost, TCP port = 64711.
+Apr 14 21:14:18.565 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 14 21:14:18.567 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\USER-M\GNS3\projects\SecureIoTServer\project-files\dynamips 
+Apr 14 21:14:18.567 GENERAL: working_dir=C:\Users\USER-M\GNS3\projects\SecureIoTServer\project-files\dynamips
+Apr 14 21:14:18.567 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\USER-M\GNS3\projects\SecureIoTServer\project-files\dynamips\cf41cab2-34d8-4e33-94a7-45b698d74393 
+Apr 14 21:14:18.570 GENERAL: working_dir=C:\Users\USER-M\GNS3\projects\SecureIoTServer\project-files\dynamips\cf41cab2-34d8-4e33-94a7-45b698d74393
+Apr 14 21:14:18.570 HYPERVISOR: exec_cmd: vm create R2 2 c7200 
+Apr 14 21:14:18.571 VM: VM R2 created.
+Apr 14 21:14:18.572 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5005 
+Apr 14 21:14:18.572 HYPERVISOR: exec_cmd: c7200 get_mac_addr R2 
+Apr 14 21:14:18.573 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.573 HYPERVISOR: exec_cmd: vm slot_add_binding R2 0 0 C7200-IO-FE 
+Apr 14 21:14:18.574 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:14:18.574 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.574 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x60630d08 
+Apr 14 21:14:18.574 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Apr 14 21:14:18.575 HYPERVISOR: exec_cmd: vm set_ram R2 512 
+Apr 14 21:14:18.575 HYPERVISOR: exec_cmd: vm set_nvram R2 512 
+Apr 14 21:14:18.575 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Apr 14 21:14:18.576 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.576 HYPERVISOR: exec_cmd: vm slot_add_binding R2 1 0 PA-FE-TX 
+Apr 14 21:14:18.577 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.577 HYPERVISOR: exec_cmd: vm slot_add_binding R2 2 0 PA-FE-TX 
+Apr 14 21:14:18.578 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.578 HYPERVISOR: exec_cmd: vm slot_add_binding R2 3 0 PA-FE-TX 
+Apr 14 21:14:18.578 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.578 HYPERVISOR: exec_cmd: vm slot_add_binding R2 4 0 PA-FE-TX 
+Apr 14 21:14:18.579 HYPERVISOR: exec_cmd: c7200 set_midplane R2 std 
+Apr 14 21:14:18.580 HYPERVISOR: exec_cmd: vm get_status R2 
+Apr 14 21:14:18.580 HYPERVISOR: exec_cmd: c7200 set_npe R2 npe-200 
+Apr 14 21:14:18.626 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:14:20.367 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:14:22.733 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:16:25.851 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:16:25.852 HYPERVISOR: exec_cmd: vm rename R2 RouterB 
+Apr 14 21:16:25.908 HYPERVISOR: exec_cmd: vm set_ios RouterB C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:18:26.285 HYPERVISOR: exec_cmd: vm set_ios RouterB C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:20:24.011 HYPERVISOR: exec_cmd: nio create_udp udp-e04878a7-4cfa-4fc9-8f54-142d3a446d45 10010 127.0.0.1 10011 
+Apr 14 21:20:24.266 HYPERVISOR: exec_cmd: vm slot_add_nio_binding RouterB 0 0 udp-e04878a7-4cfa-4fc9-8f54-142d3a446d45 
+Apr 14 21:20:24.266 HYPERVISOR: exec_cmd: vm get_status RouterB 
+Apr 14 21:20:54.061 HYPERVISOR: exec_cmd: nio create_udp udp-e582e218-0bfc-44af-844b-883e558ac6c2 10014 127.0.0.1 10015 
+Apr 14 21:20:54.068 HYPERVISOR: exec_cmd: vm slot_add_nio_binding RouterB 1 0 udp-e582e218-0bfc-44af-844b-883e558ac6c2 
+Apr 14 21:20:54.068 HYPERVISOR: exec_cmd: vm get_status RouterB 
+Apr 14 21:23:01.876 HYPERVISOR: exec_cmd: vm set_ios RouterB C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:23:06.738 HYPERVISOR: exec_cmd: vm set_ios RouterB C:/Users/USER-M/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Apr 14 21:29:26.659 HYPERVISOR: exec_cmd: vm set_ghost_status RouterB 2 
+Apr 14 21:29:26.660 HYPERVISOR: exec_cmd: vm set_ghost_file RouterB C:\Users\USER-M\GNS3\projects\SecureIoTServer\project-files\dynamips\c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+Apr 14 21:29:26.661 HYPERVISOR: exec_cmd: vm get_status RouterB 
+Apr 14 21:29:26.661 HYPERVISOR: exec_cmd: vm set_config RouterB configs\i2_startup-config.cfg 
+Apr 14 21:29:26.662 HYPERVISOR: exec_cmd: vm start RouterB 
+Apr 14 21:29:57.048 HYPERVISOR: exec_cmd: vm extract_config RouterB 
+Apr 14 21:41:27.291 HYPERVISOR: exec_cmd: vm extract_config RouterB 

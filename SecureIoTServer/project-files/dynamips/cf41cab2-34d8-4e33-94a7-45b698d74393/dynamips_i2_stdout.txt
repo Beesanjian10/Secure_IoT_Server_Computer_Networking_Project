@@ -1,0 +1,2 @@
+C7200 'RouterB': 512 is not a valid RAM size for this NPE. Fallback to 256 Mb.
+

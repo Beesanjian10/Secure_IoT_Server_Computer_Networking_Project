@@ -1,0 +1,9 @@
+cygwin warning:
+  MS-DOS style path detected: C:\Users\USER-M\GNS3\projects\SecureIoTServer\project-files\dynamips
+  Preferred POSIX equivalent is: /cygdrive/c/Users/USER-M/GNS3/projects/SecureIoTServer/project-files/dynamips
+  CYGWIN environment variable option "nodosfilewarning" turns off this warning.
+  Consult the user's guide for more details about POSIX paths:
+    http://cygwin.com/cygwin-ug-net/using.html#using-pathnames
+C7200 'Ghost': generic_nvram_extract_config: Unknown error -61605
+C7200 'RouterA': 512 is not a valid RAM size for this NPE. Fallback to 256 Mb.
+
